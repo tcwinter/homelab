@@ -1,0 +1,1 @@
+This repo is for my homelab. Not what I'll create just yet, but hopefully some CI/CD pipelines and obserability. 
